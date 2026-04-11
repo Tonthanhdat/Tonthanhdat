@@ -1,4 +1,4 @@
-## Hi there 👋
+
 
 <!--
 **Tonthanhdat/Tonthanhdat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,46 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+# Hi there! 👋 I'm Tôn Thành Đạt 
+
+### About Me (Description)
+* I am a third-year Artificial Intelligence student at the University of Engineering and Technology - Vietnam National University, Hanoi (UET-VNU).
+* I have a solid foundation in machine learning, deep learning, and mathematics.
+* I am keen to apply theoretical knowledge to real-world AI systems, focusing on NLP, Computer Vision, and Reinforcement Learning.
+* I am actively seeking an AI Engineer Internship to contribute to impactful projects and enhance my practical skills.
+
+---
+
+### Tech Stack & Skills
+* **Programming Languages:** Python (Main), C++.
+* **Deep Learning Frameworks:** PyTorch, TensorFlow, Keras.
+* **Computer Vision & NLP Tools:** OpenCV, NLTK, SpaCy.
+* **AI Architectures & Techniques:** CNN, RNN/LSTM, Transformer, Reinforcement Learning, Transfer Learning, Fine-tuning.
+* **MLOps & Tools:** Docker, Git, FastAPI, API deployment.
+
+---
+
+### Highlighted Projects
+
+**1. DRQA - Open-domain Question Answering** * **Role:** Team Leader (Team of 2).
+* **Description:** Built an open-domain QA system on the UIT-ViQuAD2.0 dataset. Architected a 3-stage pipeline integrating a hybrid Retriever (BM25 + E5), a Cross-Encoder ViRanker, and an XLM-R module.
+* **Deployment:** Wrapped the inference pipeline into RESTful APIs using FastAPI.
+* **Results:** Achieved an Exact Match (EM) of 59.65% and F1 score of 77.37.
+* **Technologies:** *Python, PyTorch, Transformers, FastAPI*.
+
+**2. Pneumonia Detection from Chest X-ray Images**
+* **Description:** An automated computer vision system utilizing Transfer Learning (Xception model) and a CBAM Attention module to detect pneumonia from medical scans.
+* **Optimization:** Applied Focal Loss, L2 Regularization, and used Grad-CAM for model interpretability.
+* **Results:** Reached 92.15% Accuracy and 0.9667 AUC.
+* **Technologies:** *TensorFlow, Keras, Python*.
+
+**3. LunarLander-v3 (Reinforcement Learning)**
+* **Description:** Programmed and trained Deep Q-Network (DQN) and Proximal Policy Optimization (PPO) algorithms from scratch within the Gymnasium environment to safely land a spacecraft.
+* **Results:** Maintained highly stable agent performance with an average reward > 200.
+* **Technologies:** *Python, PyTorch, Gymnasium*.
+
+---
+
+### Let's Connect
+* **Email:** thanhdatton0@gmail.com [cite: 4]
+* **LinkedIn:** [Insert your LinkedIn Link here]
