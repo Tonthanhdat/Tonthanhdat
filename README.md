@@ -53,7 +53,8 @@ Here are some ideas to get you started:
 * **Technologies:** *Python, PyTorch, Gymnasium*.
 
 ---
-
+<!--
 ### Let's Connect
 * **Email:** thanhdatton0@gmail.com [cite: 4]
 * **LinkedIn:** [Insert your LinkedIn Link here]
+-->
