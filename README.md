@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 # Hi there! 👋 I'm Tôn Thành Đạt 
 
 ### About Me (Description)
-* I am a third-year Artificial Intelligence student at the University of Engineering and Technology - Vietnam National University, Hanoi (UET-VNU).
+* I am a fourth-year Artificial Intelligence student at the University of Engineering and Technology - Vietnam National University, Hanoi (UET-VNU).
 * I have a solid foundation in machine learning, deep learning, and mathematics.
 * I am keen to apply theoretical knowledge to real-world AI systems, focusing on NLP, Computer Vision, and Reinforcement Learning.
 * I am actively seeking an AI Engineer Internship to contribute to impactful projects and enhance my practical skills.
@@ -52,6 +52,17 @@ Here are some ideas to get you started:
 * **Results:** Maintained highly stable agent performance with an average reward > 200.
 * **Technologies:** *Python, PyTorch, Gymnasium*.
 
+**4. Vietnamese Legal Question Answering System (RAG + Knowledge Graph)**
+- **Description:** Developed a Vietnamese legal question-answering platform combining retrieval-augmented generation, BM25 search, and knowledge-graph-based retrieval to produce answers grounded in legal documents.
+- **Engineering:** Built document ingestion, retrieval, and citation components using FastAPI, Neo4j, MongoDB, Redis, MinIO, and Docker.
+- **Technologies:** Python, RAG, BM25, FastAPI, Neo4j, Docker.
+- **Repository:** [Legal-question-answering-system](https://github.com/Tonthanhdat/Legal-question-answering-system)
+
+**5. YOLOv3 Object Detection from Scratch**
+- **Description:** Implemented the YOLOv3 object detection architecture in PyTorch, including anchor boxes, loss computation, and non-maximum suppression.
+- **Engineering:** Developed training, inference, and evaluation workflows, including mAP-based assessment.
+- **Technologies:** Python, PyTorch, CNN, Computer Vision.
+- **Repository:** [YOLOv3-from-scratch](https://github.com/Tonthanhdat/YOLOv3-from-scratch)
 ---
 <!--
 ### Let's Connect
