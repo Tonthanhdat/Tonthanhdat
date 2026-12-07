@@ -35,35 +35,37 @@ Here are some ideas to get you started:
 
 ### Highlighted Projects
 
-**1. DRQA - Open-domain Question Answering** * **Role:** Team Leader (Team of 2).
-* **Description:** Built an open-domain QA system on the UIT-ViQuAD2.0 dataset. Architected a 3-stage pipeline integrating a hybrid Retriever (BM25 + E5), a Cross-Encoder ViRanker, and an XLM-R module.
-* **Deployment:** Wrapped the inference pipeline into RESTful APIs using FastAPI.
-* **Results:** Achieved an Exact Match (EM) of 59.65% and F1 score of 77.37.
-* **Technologies:** *Python, PyTorch, Transformers, FastAPI*.
-
-**2. Pneumonia Detection from Chest X-ray Images**
-* **Description:** An automated computer vision system utilizing Transfer Learning (Xception model) and a CBAM Attention module to detect pneumonia from medical scans.
-* **Optimization:** Applied Focal Loss, L2 Regularization, and used Grad-CAM for model interpretability.
-* **Results:** Reached 92.15% Accuracy and 0.9667 AUC.
-* **Technologies:** *TensorFlow, Keras, Python*.
-
-**3. LunarLander-v3 (Reinforcement Learning)**
-* **Description:** Programmed and trained Deep Q-Network (DQN) and Proximal Policy Optimization (PPO) algorithms from scratch within the Gymnasium environment to safely land a spacecraft.
-* **Results:** Maintained highly stable agent performance with an average reward > 200.
-* **Technologies:** *Python, PyTorch, Gymnasium*.
-
-**4. Vietnamese Legal Question Answering System (RAG + Knowledge Graph)**
+**1. Vietnamese Legal Question Answering System (RAG + Knowledge Graph)**
 - **Description:** Developed a Vietnamese legal question-answering platform combining retrieval-augmented generation, BM25 search, and knowledge-graph-based retrieval to produce answers grounded in legal documents.
 - **Engineering:** Built document ingestion, retrieval, and citation components using FastAPI, Neo4j, MongoDB, Redis, MinIO, and Docker.
 - **Technologies:** Python, RAG, BM25, FastAPI, Neo4j, Docker.
 - **Repository:** [Legal-question-answering-system](https://github.com/Tonthanhdat/Legal-question-answering-system)
 
+**2. DRQA - Open-domain Question Answering** * **Role:** Team Leader (Team of 2).
+* **Description:** Built an open-domain QA system on the UIT-ViQuAD2.0 dataset. Architected a 3-stage pipeline integrating a hybrid Retriever (BM25 + E5), a Cross-Encoder ViRanker, and an XLM-R module.
+* **Deployment:** Wrapped the inference pipeline into RESTful APIs using FastAPI.
+* **Results:** Achieved an Exact Match (EM) of 59.65% and F1 score of 77.37.
+* **Technologies:** *Python, PyTorch, Transformers, FastAPI*.
+
+**3. Pneumonia Detection from Chest X-ray Images**
+* **Description:** An automated computer vision system utilizing Transfer Learning (Xception model) and a CBAM Attention module to detect pneumonia from medical scans.
+* **Optimization:** Applied Focal Loss, L2 Regularization, and used Grad-CAM for model interpretability.
+* **Results:** Reached 92.15% Accuracy and 0.9667 AUC.
+* **Technologies:** *TensorFlow, Keras, Python*.
+
+**4. LunarLander-v3 (Reinforcement Learning)**
+* **Description:** Programmed and trained Deep Q-Network (DQN) and Proximal Policy Optimization (PPO) algorithms from scratch within the Gymnasium environment to safely land a spacecraft.
+* **Results:** Maintained highly stable agent performance with an average reward > 200.
+* **Technologies:** *Python, PyTorch, Gymnasium*.
+
+
+<!--
 **5. YOLOv3 Object Detection from Scratch**
 - **Description:** Implemented the YOLOv3 object detection architecture in PyTorch, including anchor boxes, loss computation, and non-maximum suppression.
 - **Engineering:** Developed training, inference, and evaluation workflows, including mAP-based assessment.
 - **Technologies:** Python, PyTorch, CNN, Computer Vision.
 - **Repository:** [YOLOv3-from-scratch](https://github.com/Tonthanhdat/YOLOv3-from-scratch)
----
+--- -->
 <!--
 ### Let's Connect
 * **Email:** thanhdatton0@gmail.com [cite: 4]
