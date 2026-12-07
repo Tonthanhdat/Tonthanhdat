@@ -62,13 +62,12 @@ Here are some ideas to get you started:
 * **Repository:** [LunaLander](https://github.com/Tonthanhdat/Luna-lander)
 
 
-<!--
 **5. YOLOv3 Object Detection from Scratch**
 - **Description:** Implemented the YOLOv3 object detection architecture in PyTorch, including anchor boxes, loss computation, and non-maximum suppression.
 - **Engineering:** Developed training, inference, and evaluation workflows, including mAP-based assessment.
 - **Technologies:** Python, PyTorch, CNN, Computer Vision.
 - **Repository:** [YOLOv3-from-scratch](https://github.com/Tonthanhdat/YOLOv3-from-scratch)
---- -->
+---
 <!--
 ### Let's Connect
 * **Email:** thanhdatton0@gmail.com [cite: 4]
