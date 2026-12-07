@@ -46,17 +46,20 @@ Here are some ideas to get you started:
 * **Deployment:** Wrapped the inference pipeline into RESTful APIs using FastAPI.
 * **Results:** Achieved an Exact Match (EM) of 59.65% and F1 score of 77.37.
 * **Technologies:** *Python, PyTorch, Transformers, FastAPI*.
+* **Repository:** [DrQA](https://github.com/Tonthanhdat/NLP-QA)
 
 **3. Pneumonia Detection from Chest X-ray Images**
 * **Description:** An automated computer vision system utilizing Transfer Learning (Xception model) and a CBAM Attention module to detect pneumonia from medical scans.
 * **Optimization:** Applied Focal Loss, L2 Regularization, and used Grad-CAM for model interpretability.
 * **Results:** Reached 92.15% Accuracy and 0.9667 AUC.
 * **Technologies:** *TensorFlow, Keras, Python*.
+* **Repository:** [Detect-chest-X-ray-images](https://github.com/Tonthanhdat/ML-Pneumonia-Detection)
 
 **4. LunarLander-v3 (Reinforcement Learning)**
 * **Description:** Programmed and trained Deep Q-Network (DQN) and Proximal Policy Optimization (PPO) algorithms from scratch within the Gymnasium environment to safely land a spacecraft.
 * **Results:** Maintained highly stable agent performance with an average reward > 200.
 * **Technologies:** *Python, PyTorch, Gymnasium*.
+* **Repository:** [LunaLander](https://github.com/Tonthanhdat/Luna-lander)
 
 
 <!--
